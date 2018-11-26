@@ -64,15 +64,11 @@ Add getField and setField helper functions to calculate the index and retrieve t
  
 };
 
-Building a Turn-Based Multiplayer Game with GameSparks and Unity : Part 2
-INTERMEDIATE MULTIPLAYER TUTORIAL DECEMBER 8, 2017
-Building a Turn-Based Multiplayer Game with GameSparks and Unity: Part 2
+
 In the previous part of this tutorial we’ve covered GameSparks basic concepts, including the configuration of matchmaking and setting up the Challenges. Today we will further explore the Cloud Code and implement our server-side game logic.
 
 As you probably remember, Cloud Code is essentially JavaScript and most of the good practices translate well if you have used JavaScript before.
 
-
-Game Logic Cloud Code
 Start out with creating a new GameSparks module, which is a script that you can later use in any other Cloud Code scripts.
 
 There are many ways to structure your code in JavaScript, but we’ll present how to use the module design pattern (don’t confuse with a GameSparks module) to create a board object.
@@ -91,24 +87,14 @@ Inside define three constants, representing piece types.
 const EMPTY_PIECE = 0;
 const HEARTS_PIECE = 1;
 const SKULLS_PIECE = 2;
-1
-2
-3
-const EMPTY_PIECE = 0;
-const HEARTS_PIECE = 1;
-const SKULLS_PIECE = 2;
+
 Now define createBoard function which creates and returns a new object.
 
 
 var createBoard = function(challengeID) {
     return {};
 };
-1
-2
-3
-var createBoard = function(challengeID) {
-    return {};
-};
+
 In JavaScript you can nest functions inside other functions. You can use it to your advantage. Inside createBoard you can define any number of variables. Thanks to the closure they will be accessible by all inner functions, but will be inaccessible from the outside. Add fields variable, which we’ll use to store the board representation, as well as some constants which will come in handy later.
 
 
