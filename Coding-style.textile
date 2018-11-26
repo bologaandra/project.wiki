@@ -24,8 +24,8 @@ we’ll present how to use the module design pattern (don’t confuse with a Gam
 JavaScript
 
 const EMPTY_PIECE = 0;
-const HEARTS_PIECE = 1;
-const SKULLS_PIECE = 2;
+const X_PIECE = 1;
+const Y_PIECE = 2;
 
 Now define createBoard function which creates and returns a new object.
 
