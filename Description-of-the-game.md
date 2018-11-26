@@ -1,0 +1,2 @@
+Our game is a turn-based strategy game where you will compete with other players to maneuver around the map and develop different ways to defeat your opponent. Use your tactics and try to read the other one's mind, then dominate your opponents in the arena to claim your so much desired victory.
+The game is intended for any type of person that would like to have fun and try to develop his strategies and game tactics.
